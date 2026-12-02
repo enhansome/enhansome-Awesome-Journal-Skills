@@ -12,16 +12,16 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Agent skills that help you publish in the AER faster — identification-first empirics, AEA-compliant replication, Keith-Head intros, R&R rebuttals for AER / AER:Insights / AEJ. | 助你更快发表 AER 论文的 agent skill 栈：识别优先实证、AEA 合规复现、Keith Head 式引言、R&R 审稿回复，覆盖选题到投稿全流程。",
+                "description": "Agent skills for manuscripts aimed at AER / AER:Insights / AEJ: identification-first empirics, AEA-compliant replication packages, Keith-Head intros, a simulated referee pass, R&R responses. | 面向 AER / AER:Insights / AEJ 稿件的 agent skill 栈：识别优先实证、AEA 合规复现包、Keith Head 式引言、模拟审稿、R&R 回复。",
                 "homepage": null,
                 "id": 1248751622,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-07-15T17:56:09Z",
+                "last_commit": "2026-12-02T08:22:59Z",
                 "open_issues": 0,
                 "owner": "brycewang-stanford",
                 "repo": "AER-Skills",
-                "stars": 62,
+                "stars": 63,
                 "topics": [
                   "academic-writing",
                   "aej",
@@ -66,11 +66,11 @@
                 "id": 1219596233,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T02:33:49Z",
-                "open_issues": 4,
+                "last_commit": "2026-12-02T01:57:38Z",
+                "open_issues": 1,
                 "owner": "Yuan1z0825",
                 "repo": "nature-skills",
-                "stars": 55708,
+                "stars": 55908,
                 "topics": [
                   "codex-skills",
                   "nature",
@@ -95,7 +95,7 @@
                 "open_issues": 0,
                 "owner": "Boom5426",
                 "repo": "Nature-Paper-Skills",
-                "stars": 709,
+                "stars": 711,
                 "topics": [
                   "nature-paper",
                   "paper",
@@ -130,7 +130,7 @@
                 "open_issues": 0,
                 "owner": "Galaxy-Dawn",
                 "repo": "claude-scholar",
-                "stars": 6133,
+                "stars": 6138,
                 "topics": [
                   "academic-research",
                   "ai-agents",
@@ -161,10 +161,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-05-14T09:08:48Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "zLanqing",
                 "repo": "codex-claude-academic-skills",
-                "stars": 6416,
+                "stars": 6459,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:15:50.725Z"
@@ -185,7 +185,7 @@
                 "open_issues": 0,
                 "owner": "hanlulong",
                 "repo": "econ-writing-skill",
-                "stars": 762,
+                "stars": 768,
                 "topics": [
                   "academic-writing",
                   "agent-skills",
@@ -211,11 +211,11 @@
                 "id": 1298724548,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-07T18:58:38Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-01T20:10:35Z",
+                "open_issues": 5,
                 "owner": "hanlulong",
                 "repo": "econ-paper-review-skill",
-                "stars": 39,
+                "stars": 42,
                 "topics": [
                   "academic-writing",
                   "agent-skills",
@@ -255,7 +255,7 @@
                 "open_issues": 0,
                 "owner": "hanlulong",
                 "repo": "econ-slides-skill",
-                "stars": 35,
+                "stars": 37,
                 "topics": [
                   "academic-writing",
                   "agent-skills",
@@ -299,11 +299,11 @@
             "id": 1167300963,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T10:01:38Z",
-            "open_issues": 58,
+            "last_commit": "2026-12-02T15:59:03Z",
+            "open_issues": 56,
             "owner": "Imbad0202",
             "repo": "academic-research-skills",
-            "stars": 59214,
+            "stars": 59405,
             "topics": [
               "academic-pipeline",
               "academic-writing",
@@ -324,16 +324,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🔬 A curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖8大社会科学学科的实证研究。CoPaper.AI 20分钟完成一篇可复现的规范实证论文，并支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP.",
+            "description": "🔬 A curated collection of 23,000+ agent skills for reproducible empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖 8 大社会科学学科的可复现实证研究，支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP, the team behind StatsPAI.",
             "homepage": "https://copaper.ai",
             "id": 1200204014,
             "language": "Stata",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T16:20:16Z",
+            "last_commit": "2026-12-02T08:01:40Z",
             "open_issues": 4,
             "owner": "brycewang-stanford",
             "repo": "Auto-Empirical-Research-Skills",
-            "stars": 5370,
+            "stars": 5397,
             "topics": [
               "academic-research",
               "agent-skills",
@@ -351,7 +351,8 @@
               "reproducible-research",
               "skills-library",
               "social-science",
-              "sociology"
+              "sociology",
+              "statspai"
             ]
           },
           "first_seen": "2026-08-28T06:15:50.725Z"
@@ -368,11 +369,11 @@
             "id": 1219596233,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T02:33:49Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-02T01:57:38Z",
+            "open_issues": 1,
             "owner": "Yuan1z0825",
             "repo": "nature-skills",
-            "stars": 55708,
+            "stars": 55908,
             "topics": [
               "codex-skills",
               "nature",
@@ -394,10 +395,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-05-14T09:08:48Z",
-            "open_issues": 4,
+            "open_issues": 5,
             "owner": "zLanqing",
             "repo": "codex-claude-academic-skills",
-            "stars": 6416,
+            "stars": 6459,
             "topics": []
           },
           "first_seen": "2026-08-28T06:15:50.725Z"
@@ -418,7 +419,7 @@
             "open_issues": 0,
             "owner": "Galaxy-Dawn",
             "repo": "claude-scholar",
-            "stars": 6133,
+            "stars": 6138,
             "topics": [
               "academic-research",
               "ai-agents",
@@ -452,7 +453,7 @@
             "open_issues": 0,
             "owner": "Boom5426",
             "repo": "Nature-Paper-Skills",
-            "stars": 709,
+            "stars": 711,
             "topics": [
               "nature-paper",
               "paper",
@@ -480,7 +481,7 @@
             "open_issues": 0,
             "owner": "Master-cai",
             "repo": "Research-Paper-Writing-Skills",
-            "stars": 8715,
+            "stars": 8753,
             "topics": []
           },
           "first_seen": "2026-08-28T06:15:50.725Z"
@@ -501,7 +502,7 @@
             "open_issues": 11,
             "owner": "K-Dense-AI",
             "repo": "claude-scientific-writer",
-            "stars": 2618,
+            "stars": 2619,
             "topics": [
               "ai-agents",
               "anthropic",
@@ -529,7 +530,7 @@
             "open_issues": 1,
             "owner": "lishix520",
             "repo": "academic-paper-skills",
-            "stars": 1516,
+            "stars": 1517,
             "topics": [
               "academic-writing",
               "claude-code",
@@ -556,7 +557,7 @@
             "open_issues": 1,
             "owner": "LeonChaoX",
             "repo": "qinyan-academic-skills",
-            "stars": 1084,
+            "stars": 1089,
             "topics": [
               "academic",
               "ai-assistant",
@@ -588,7 +589,7 @@
             "open_issues": 5,
             "owner": "lingzhi227",
             "repo": "agent-research-skills",
-            "stars": 485,
+            "stars": 487,
             "topics": []
           },
           "first_seen": "2026-08-28T06:15:50.725Z"
@@ -609,7 +610,7 @@
             "open_issues": 1,
             "owner": "andrehuang",
             "repo": "academic-writing-agents",
-            "stars": 248,
+            "stars": 250,
             "topics": []
           },
           "first_seen": "2026-08-28T06:15:50.725Z"
@@ -684,10 +685,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-30T09:18:39Z",
-            "open_issues": 103,
+            "open_issues": 104,
             "owner": "K-Dense-AI",
             "repo": "scientific-agent-skills",
-            "stars": 59136,
+            "stars": 59313,
             "topics": [
               "agent-skills",
               "ai-scientist",
@@ -726,7 +727,7 @@
             "open_issues": 4,
             "owner": "neuromechanist",
             "repo": "research-skills",
-            "stars": 61,
+            "stars": 62,
             "topics": [
               "agenitc-ai",
               "ai-marketplace-tools",
@@ -744,19 +745,19 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:07:53.295Z",
+    "last_updated": "2026-12-02T17:46:58.570Z",
     "original_repository_info": {
       "archived": false,
-      "description": "Journal-specific Claude Code/Codex skill packs covering mainstream journals — AER, QJE, Nature, Cell, 管理世界, 经济研究 & 200+ more — your fast track to getting published. ｜ 覆盖主流期刊的 Claude Code/Codex 期刊技能包，从选题、识别策略到表格规范与审稿回复全流程，助你快速发论文。",
+      "description": "Journal-specific Claude Code/Codex skill packs for AER, QJE, Nature, Cell, 管理世界, 经济研究 & 200+ more: what each journal expects on topic fit, identification, tables and referee responses. ｜ 覆盖主流期刊的 Claude Code/Codex 期刊技能包：各刊在选题、识别策略、表格规范与审稿回复上的要求。",
       "homepage": "https://www.copaper.ai",
       "id": 1248879346,
       "language": "Stata",
       "license": "MIT",
-      "last_commit": "2026-11-28T18:51:53Z",
+      "last_commit": "2026-12-02T07:59:54Z",
       "open_issues": 0,
       "owner": "brycewang-stanford",
       "repo": "Awesome-Journal-Skills",
-      "stars": 1494,
+      "stars": 1498,
       "topics": [
         "academic-research",
         "academic-writing",
@@ -780,7 +781,7 @@
         "scholarly-publishing"
       ]
     },
-    "original_repository_sha": "b274f10ffd5829ae45f1dafc5989d5e9acd87e82",
+    "original_repository_sha": "9ee9df24ca6d20e0286018a4f53fc9a2ec06aa5f",
     "enhanced_repository": "enhansome/enhansome-Awesome-Journal-Skills",
     "enhanced_repository_description": null,
     "title": "Awesome Journal Skills (AJS) with stars"
